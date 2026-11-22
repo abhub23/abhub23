@@ -20,6 +20,7 @@ I'm a Full stack Software Engineer with 1.6 years of experience building scalabl
 
 ## Full-stack Projects
 - [Purge AI](https://purgeai.abdullahtech.dev) - AI powered GitHub PR (pull request) reviewer for large codebases.
+- [Euler](https://euler.abdullahtech.dev) - AI Agent SaaS.
 - [Privado](https://privado.abdullahtech.dev) - A Web-sockets based chat system with real-time duplex connection between multiple users.
 
 ## Skills
